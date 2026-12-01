@@ -77,8 +77,8 @@ With a strong foundation in statistics and hands-on experience in data science p
 
 **Duration:** Sep'26 - Oct'26 | **Type:** Self Project
 
-- Built a desktop application with Tkinter that loads CSV/Excel files and generates grouped summary reports without writing code
-- Implemented one-click data cleaning, custom Group By, Aggregation, and Value Column selection with in-app report preview
+- Built a ***desktop application with Tkinter*** that ***loads CSV/Excel files*** and ***generates grouped summary reports without writing code***
+- ***Implemented one-click data cleaning, custom Group By, Aggregation, and Value Column selection with in-app report preview***
 - Added a chart builder with in-app preview and export of reports (Excel/CSV) and charts
 - Tools: Python, Tkinter, Pandas, Matplotlib
 - **Repository:** https://github.com/sulagna01royofficial/Python-Project-Data-Analysis-Tool
@@ -87,7 +87,7 @@ With a strong foundation in statistics and hands-on experience in data science p
 **Duration:** Jul'26 - Aug'26 | **Type:** Group Project
 
 - Compared MLR and Decision Tree models on Boston Housing dataset
-- Achieved R² = 0.883 (Tree) vs 0.669 (Linear Regression) – 65% error reduction
+- Achieved ***R² = 88.3% (Tree) [test MSE : 8.554]*** vs ***R² = 66.9% (Linear Regression) [test MSE 24.291]*** – ***65% error reduction***
 - Exploratory analysis with correlation heatmap, distribution plots, and multicollinearity assessment
 - Tools: Python, Scikit-learn, Pandas, Matplotlib
 - **Repository:** https://github.com/sulagna01royofficial/A-Comparative-Study-on-the-Boston-Housing-Dataset.git

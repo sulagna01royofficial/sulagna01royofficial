@@ -64,10 +64,10 @@ With a strong foundation in statistics and hands-on experience in data science p
 ## 🏆 Key Achievements
 
 ### Scholastic Awards
-🥇 **Pratibha Samman'22** - Excellence in Class XII (National Library, Kolkata)  
-🥇 **Medha Samman'22** - Excellence in Class XII (Organized by Taaza TV, LINC)  
-🎖️ **26th Position** in **Higher Secondary Examination, West Bengal, 2022 (Among 7,20,862 students)** 
-⭐ **Top 1%** in **aggregate marks in WBCHSE Class XII**
+- 🥇 **Pratibha Samman'22** - Excellence in Class XII (National Library, Kolkata)  
+- 🥇 **Medha Samman'22** - Excellence in Class XII (Organized by Taaza TV, LINC)  
+- 🎖️ **26th Position** in **Higher Secondary Examination, West Bengal, 2022 (Among 7,20,862 students)** 
+- ⭐ **Top 1%** in **aggregate marks in WBCHSE Class XII**
 
 ---
 

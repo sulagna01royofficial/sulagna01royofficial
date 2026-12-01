@@ -96,7 +96,7 @@ With a strong foundation in statistics and hands-on experience in data science p
 **Duration:** Jun 2026 - Jul 2026 | **Type:** Self Project
 
 - Developed interactive Power BI dashboard analyzing ***8,000 students*** with ***23 variables***
-- ***Analyzed Gender, AI Tool Usage, Usage Purpose, and Passing Status***
+- ***Analyzed:** ***Gender, AI Tool Usage, Usage Purpose, and Passing Status***
 - **Created statistical measures:** ***Max/Min/Average Score, Standard Deviation***
 - **Built visualizations:** ***Area Charts, Treemaps, Pie Charts using Power BI & Excel***
 - **Repository:** https://github.com/sulagna01royofficial/Power-BI-Dashboard-on-Students-Academic-Performance-based-on-AI-Tools-Used.git

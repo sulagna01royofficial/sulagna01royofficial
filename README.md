@@ -23,7 +23,7 @@
 
 ## 🎯 About Me
 
-I'm a data enthusiast passionate about transforming raw data into actionable insights. Currently pursuing my **M.Sc. in Data Science**, I specialize in statistical analysis, predictive modelling, and business intelligence. 
+I'm a data enthusiast, passionate about transforming raw data into actionable insights. Currently pursuing my **M.Sc. in Data Science**, I specialize in statistical analysis, predictive modelling, and business intelligence. 
 
 With a strong foundation in statistics and hands-on experience in data science projects, I love exploring patterns in data and building models that solve real-world problems. From regression analysis to interactive dashboards, I'm committed to leveraging data for informed decision-making.
 
@@ -64,8 +64,8 @@ With a strong foundation in statistics and hands-on experience in data science p
 ## 🏆 Key Achievements
 
 ### Scholastic Awards
-- 🥇 **Pratibha Samman'22** - Excellence in Class XII (National Library, Kolkata)  
-- 🥇 **Medha Samman'22** - Excellence in Class XII (Organized by Taaza TV, LINC)  
+- 🥇 **Pratibha Samman'22** - **Excellence in Class XII Exam (National Library, Kolkata)**  
+- 🥇 **Medha Samman'22** - **Excellence in Class XII Exam (Organized by Taaza TV, LINC)** 
 - 🎖️ **26th Position** in **Higher Secondary Examination, West Bengal, 2022 (Among 7,20,862 students)** 
 - ⭐ **Top 1%** in **aggregate marks in WBCHSE Class XII**
 
@@ -79,37 +79,37 @@ With a strong foundation in statistics and hands-on experience in data science p
 
 - Built a ***desktop application with Tkinter*** that ***loads CSV/Excel files*** and ***generates grouped summary reports without writing code***
 - ***Implemented one-click data cleaning, custom Group By, Aggregation, and Value Column selection with in-app report preview***
-- Added a chart builder with in-app preview and export of reports (Excel/CSV) and charts
-- Tools: Python, Tkinter, Pandas, Matplotlib
+- Added a ***chart builder*** with ***in-app preview*** and ***export of reports (Excel/CSV) and charts***
+- **Tools:** **Python, Tkinter, Pandas, Matplotlib**
 - **Repository:** https://github.com/sulagna01royofficial/Python-Project-Data-Analysis-Tool
 
 ### 2.🏠 Prediction of Median Home Value: Linear Regression vs. Decision Tree
 **Duration:** Jul'26 - Aug'26 | **Type:** Group Project
 
-- Compared MLR and Decision Tree models on Boston Housing dataset
-- Achieved ***R² = 88.3% (Tree) [test MSE : 8.554]*** vs ***R² = 66.9% (Linear Regression) [test MSE 24.291]*** – ***65% error reduction***
-- Exploratory analysis with correlation heatmap, distribution plots, and multicollinearity assessment
-- Tools: Python, Scikit-learn, Pandas, Matplotlib
+- ***Compared MLR and Decision Tree models*** on ***Boston Housing dataset***
+- Run exploratory analysis (correlation heatmap, scatter plots, distribution and skewness/kurtosis measures) and identified rm and lstat as the strongest predictors, plus multicollinearity between tax and rad.
+- Tuned tree depth and reached a ***test R² of 88.3% (test MSE 8.554)***, against ***66.9% (test MSE 24.291)*** for linear regression, a ***~65% reduction in test error***.
+- **Tools:** **Python, Scikit-learn, Pandas, Matplotlib**
 - **Repository:** https://github.com/sulagna01royofficial/A-Comparative-Study-on-the-Boston-Housing-Dataset.git
 
 ### 3. 📊 Power BI Dashboard: Students' Academic Performance Based on AI Tools Used
 **Duration:** Jun 2026 - Jul 2026 | **Type:** Self Project
 
-- Developed interactive Power BI dashboard analyzing 8,000 students with 23 variables
-- Analyzed Gender, AI Tool Usage, Usage Purpose, and Passing Status
-- Created statistical measures: Max/Min/Average Score, Standard Deviation
-- Built visualizations: Area Charts, Treemaps, Pie Charts using Power BI & Excel
+- Developed interactive Power BI dashboard analyzing ***8,000 students*** with ***23 variables***
+- ***Analyzed Gender, AI Tool Usage, Usage Purpose, and Passing Status***
+- **Created statistical measures:** ***Max/Min/Average Score, Standard Deviation***
+- **Built visualizations:** ***Area Charts, Treemaps, Pie Charts using Power BI & Excel***
 - **Repository:** https://github.com/sulagna01royofficial/Power-BI-Dashboard-on-Students-Academic-Performance-based-on-AI-Tools-Used.git
 ---
 
 ### 4. 🤖 Predictive Analytics: Students' Academic Performance
 **Duration:** Jan 2026 - Jun 2026 | **Type:** M.Sc. Semester 2 Course Project
 
-- Analyzed synthetic dataset: 8,000 students, 23 variables, Class 10-3rd year coverage
-- **Multiple Linear Regression Model:** R² = **86.4%** ✅
-- **Logistic Regression Model:** Precision = **95%**, Recall = **97%** ✅
-- Compared MLR (Final Score) vs Logistic Regression (Passing Status)
-- Used 21 predictor variables with RStudio, Minitab, PowerPoint
+- **Analyzed synthetic dataset: 8,000 students, 23 variables, Class 10-3rd year coverage**
+- **Multiple Linear Regression Model:** **R² = 86.4%** ✅
+- **Logistic Regression Model:** **Precision = 95%**, **Recall = 97%** ✅
+- ***Compared MLR (Final Score) vs Logistic Regression (Passing Status) using 21 predictor variables***
+- **Tools:** RStudio, Minitab, PowerPoint
 - **Repository:** https://github.com/sulagna01royofficial/Students-Academic-Performance.git
 ---
 
@@ -117,10 +117,9 @@ With a strong foundation in statistics and hands-on experience in data science p
 **Duration:** Sep 2024 - Apr 2025 | **Type:** B.Sc. Statistics Dissertation
 
 - Conducted undergraduate final-year dissertation analysis
-- Analyzed Semester 4 marks vs daily routine factors (Self-Study, Physical Exercise, Sleep, Travel, Media Usage)
-- Performed Univariate, Bivariate, and Multivariate Model Estimation
-- Used 6-Variate Linear Regression Model with R² = 86.4%
-- Tools: R, Minitab, Excel, Statistical Analysis
+- ***Analyzed Semester 4 marks vs daily routine factors (Self-Study, Physical Exercise, Sleep, Travel, Media Usage)***
+- Performed ***Univariate, Bivariate, and Multivariate Model Estimation***
+- **Tools:** R, Minitab, Excel, Statistical Analysis
 - **Repository:** https://github.com/sulagna01royofficial/Influence-of-Daily-Routine-on-Semester-Marks.git
 
 ---

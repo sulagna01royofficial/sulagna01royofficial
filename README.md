@@ -54,8 +54,8 @@ With a strong foundation in statistics and hands-on experience in data science p
 
 | Degree | Institute | Year | Status |
 |--------|-----------|------|--------|
-| **M.Sc. Data Science** | St. Xavier's College (Autonomous), Kolkata | 2025-2027 | Pursuing |
-| **B.Sc. Statistics (Hons.)** | St. Xavier's College (Autonomous), Kolkata | 2022-2025 | ✅ Completed |
+| **M.Sc. Data Science** | St. Xavier's College (Autonomous), Kolkata | 2025-2027 | Pursuing (CGPA : 6.94 (till Semester 2)|
+| **B.Sc. Statistics (Hons.)** | St. Xavier's College (Autonomous), Kolkata | 2022-2025 | ✅ Completed (CGPA : 6.17) |
 | **WBCHSE (XII)** | The BSS School, Kolkata | 2022 | ✅ Completed (96.5%) |
 | **WBBSE (X)** | The BSS School, Kolkata | 2020 | ✅ Completed (85.8%) |
 
@@ -130,10 +130,11 @@ With a strong foundation in statistics and hands-on experience in data science p
 ✅ **30 Days Power BI Micro Course** - SkillCourse (Jun 2026)  
 ✅ **30 Days Python Micro Course** - SkillCourse (Jun 2026)  
 ✅ **Claude 101** - Anthropic (Jun 2026) | Credential ID: qwp6mxo8nqe5  
+✅ **AI Tools & Claude** - be10x (Oct 2026) | [Link](mailto:https://drive.google.com/file/d/1bFEhynSzolNR3-6JmaYOXQINQyPdjlWG/view?usp=drivesdk)
 
 ---
 
-## 🎨 Relevant Coursework
+## 🎨 Relevant Coursework ( ⭐ : A Grade, ⭐⭐ : A+ Grade )
 
 ### Undergraduate (Statistics Honours)
 - Probability & Probability Distribution I & II ⭐
@@ -174,9 +175,12 @@ With a strong foundation in statistics and hands-on experience in data science p
 
 ## 🎪 Beyond Data Science
 
-- 🏊 **Swimming** - Represented Kolkata as a Butterfly Swimmer for several years 
-- 🎨 **Fine Arts** - Completed Chitra Visharad (5-year Diploma) under Pracheen Kala Kendra, Chandigarh 
-- 💃 **Bharatnatyam Dance** - Pursuing Bhushan (3rd Year Course) under Pracheen Kala Kendra, Chandigarh  
+- 🏊 **Swimming**
+- Represented Kolkata as a Butterfly Swimmer for several years and achieved in Intra-State competitions.
+- Secured 1st place in the 50-metres Breaststroke at the Inter-Departmental Annual Swimming Competition (2024-25) held at the St. Xavier’s College (Autonomous), Kolkata.
+- Secured 2nd place in the 50-metres Butterfly at the Inter-Departmental Annual Swimming Competition (2024-25) held at the St. Xavier’s College (Autonomous), Kolkata.
+- 🎨 **Fine Arts** - Completed Chitra Visharad (5-year Diploma) under Pracheen Kala Kendra, Chandigarh.
+- 💃 **Bharatnatyam Dance** - Pursuing Bhushan (3rd Year Course) under Pracheen Kala Kendra, Chandigarh. 
 
 ---
 

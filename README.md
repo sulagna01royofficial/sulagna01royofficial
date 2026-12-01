@@ -9,7 +9,7 @@
   
 **📊 Data Science | 📈 Statistics | 🤖 Predictive Analytics | 🧠 Machine Learning**
 
-*Final Year M.Sc. Data Science Student @ St. Xavier's College (Autonomous), Kolkata*
+***Final Year M.Sc. Data Science Student @ St. Xavier's College (Autonomous), Kolkata***
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sulagna01-roy)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sulagna01royofficial)
@@ -54,7 +54,7 @@ With a strong foundation in statistics and hands-on experience in data science p
 
 | Degree | Institute | Year | Status |
 |--------|-----------|------|--------|
-| **M.Sc. Data Science** | St. Xavier's College (Autonomous), Kolkata | 2025-2027 | Pursuing (CGPA : 6.94 (till Semester 2)|
+| **M.Sc. Data Science** | St. Xavier's College (Autonomous), Kolkata | 2025-2027 | Pursuing (CGPA : 6.94 (till Semester 2))|
 | **B.Sc. Statistics (Hons.)** | St. Xavier's College (Autonomous), Kolkata | 2022-2025 | ✅ Completed (CGPA : 6.17) |
 | **WBCHSE (XII)** | The BSS School, Kolkata | 2022 | ✅ Completed (96.5%) |
 | **WBBSE (X)** | The BSS School, Kolkata | 2020 | ✅ Completed (85.8%) |
@@ -66,8 +66,8 @@ With a strong foundation in statistics and hands-on experience in data science p
 ### Scholastic Awards
 🥇 **Pratibha Samman'22** - Excellence in Class XII (National Library, Kolkata)  
 🥇 **Medha Samman'22** - Excellence in Class XII (Organized by Taaza TV, LINC)  
-🎖️ **26th Position** in Higher Secondary Examination, West Bengal, 2022 (Among 7,20,862 students)  
-⭐ **Top 1%** in aggregate marks in WBCHSE Class XII
+🎖️ **26th Position** in **Higher Secondary Examination, West Bengal, 2022 (Among 7,20,862 students)** 
+⭐ **Top 1%** in **aggregate marks in WBCHSE Class XII**
 
 ---
 
